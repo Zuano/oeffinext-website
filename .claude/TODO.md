@@ -94,5 +94,5 @@ per API anlegen (`POST /api/v4/zones` mit der Punycode-Form), danach funktionier
 - **2026-12-13** – Google Search Console: Bestätigungsdatei `googleb6b51e42fd3325f2.html` mit
   Christians Freigabe in `main` gemergt und live geprüft (Status 200, Inhalt stimmt).
   Datei nie löschen, sonst ist die Bestätigung weg.
-  - [ ] Christian: URL-Präfix `https://oeffinext.app/` in der Search Console bestätigen
-  - [ ] Christian: dort `sitemap.xml` einreichen
+  - [x] URL-Präfix `https://oeffinext.app/` in der Search Console bestätigt (2026-12-13)
+  - [x] `sitemap.xml` eingereicht: Erfolgreich, 2 Seiten erkannt (2026-12-13)
