@@ -91,7 +91,8 @@ per API anlegen (`POST /api/v4/zones` mit der Punycode-Form), danach funktionier
 - **2026-08-19** – Cloudflare-Zone aktiviert (Free-Plan), SSL-Zertifikat ausgestellt,
   Weiterleitung inkl. HTTPS end-to-end getestet und bestätigt. Damit ist die
   HTTPS-Einschränkung von Namecheap behoben.
-- **2026-12-13** – Google Search Console: Bestätigungsdatei `googleb6b51e42fd3325f2.html` auf
-  Branch `feature/google-bestaetigung` vorbereitet. **Offen:** Merge in `main` (Christians
-  Freigabe), danach live prüfen, in der Search Console als URL-Präfix `https://oeffinext.app/`
-  bestätigen und `sitemap.xml` einreichen. Datei nie löschen, sonst ist die Bestätigung weg.
+- **2026-12-13** – Google Search Console: Bestätigungsdatei `googleb6b51e42fd3325f2.html` mit
+  Christians Freigabe in `main` gemergt und live geprüft (Status 200, Inhalt stimmt).
+  Datei nie löschen, sonst ist die Bestätigung weg.
+  - [ ] Christian: URL-Präfix `https://oeffinext.app/` in der Search Console bestätigen
+  - [ ] Christian: dort `sitemap.xml` einreichen
