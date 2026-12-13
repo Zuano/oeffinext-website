@@ -96,3 +96,5 @@ per API anlegen (`POST /api/v4/zones` mit der Punycode-Form), danach funktionier
   Datei nie löschen, sonst ist die Bestätigung weg.
   - [x] URL-Präfix `https://oeffinext.app/` in der Search Console bestätigt (2026-12-13)
   - [x] `sitemap.xml` eingereicht: Erfolgreich, 2 Seiten erkannt (2026-12-13)
+- **2026-12-13** – Englische LinzNext-Seite `/linznext/en/` in `sitemap.xml` aufgenommen (Christians
+  Freigabe). WienNext bewusst nicht aufgenommen, solange es auf Eis liegt.
